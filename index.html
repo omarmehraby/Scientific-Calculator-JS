@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Demo - Calculator</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="calculator" role="application" aria-label="Scientific calculator">
+    <div class="calc-title" aria-hidden="false"><h2>Scientific Calculator</h2></div>
+    <div class="display" id="display" aria-live="polite">0</div>
+    
+    <!-- Scientific Functions (5 columns, 2 rows = 10 buttons) -->
+    <div class="keys-group sci-functions">
+      <button class="btn func sci" data-value="sin(">sin</button>
+      <button class="btn func sci" data-value="cos(">cos</button>
+      <button class="btn func sci" data-value="tan(">tan</button>
+      <button class="btn func sci" data-value="log(">log</button>
+      <button class="btn func sci" data-value="ln(">ln</button>
+      <button class="btn func sci" data-value="sqrt(">√</button>
+      <button class="btn func sci" data-value="abs(">abs</button>
+      <button class="btn constant" data-value="π">π</button>
+      <button class="btn constant" data-value="e">e</button>
+      <button class="btn operator" data-value="^">^</button>
+    </div>
+
+    <!-- Basic Calculator (4 columns, 5 rows = 20 buttons) -->
+    <div class="keys-group basic-keys">
+      <!-- Row 1 -->
+      <button class="btn clear" data-value="C">C</button>
+      <button class="btn operator" data-value="(">(</button>
+      <button class="btn operator" data-value=")">)</button>
+      <button class="btn operator" data-value="-">-</button>
+
+      <!-- Row 2 -->
+      <button class="btn number" data-value="7">7</button>
+      <button class="btn number" data-value="8">8</button>
+      <button class="btn number" data-value="9">9</button>
+      <button class="btn operator" data-value="/">÷</button>
+
+      <!-- Row 3 -->
+      <button class="btn number" data-value="4">4</button>
+      <button class="btn number" data-value="5">5</button>
+      <button class="btn number" data-value="6">6</button>
+      <button class="btn operator" data-value="*">×</button>
+
+      <!-- Row 4 -->
+      <button class="btn number" data-value="1">1</button>
+      <button class="btn number" data-value="2">2</button>
+      <button class="btn number" data-value="3">3</button>
+      <button class="btn operator" data-value="+">+</button>
+
+      <!-- Row 5 -->
+      <button class="btn number dot" data-value=".">.</button>
+      <button class="btn number" data-value="0">0</button>
+      <button class="btn backspace" data-value="⌫">⌫</button>
+      <button class="btn equals" data-value="=">=</button>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
